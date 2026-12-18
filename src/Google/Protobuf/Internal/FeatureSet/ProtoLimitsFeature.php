@@ -12,9 +12,6 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Container message for scoping `EnforceProtoLimits` enum values.
- * See https://protobuf.dev/editions/features/#enforce_proto_limits
- *
  * Generated from protobuf message <code>google.protobuf.FeatureSet.ProtoLimitsFeature</code>
  */
 class ProtoLimitsFeature extends \Google\Protobuf\Internal\Message

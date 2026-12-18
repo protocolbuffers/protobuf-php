@@ -92,7 +92,6 @@ class MessageOptions extends \Google\Protobuf\Internal\Message
     protected $deprecated_legacy_json_field_conflicts = null;
     /**
      * Any features defined in the specific edition.
-     * See https://protobuf.dev/editions/features/
      * WARNING: This field should only be used by protobuf plugins or special
      * cases like the proto compiler. Other uses are discouraged and
      * developers should rely on the protoreflect APIs for their client language.
@@ -168,7 +167,6 @@ class MessageOptions extends \Google\Protobuf\Internal\Message
      *           teams have had time to migrate.
      *     @type \Google\Protobuf\Internal\FeatureSet $features
      *           Any features defined in the specific edition.
-     *           See https://protobuf.dev/editions/features/
      *           WARNING: This field should only be used by protobuf plugins or special
      *           cases like the proto compiler. Other uses are discouraged and
      *           developers should rely on the protoreflect APIs for their client language.
@@ -455,7 +453,6 @@ class MessageOptions extends \Google\Protobuf\Internal\Message
 
     /**
      * Any features defined in the specific edition.
-     * See https://protobuf.dev/editions/features/
      * WARNING: This field should only be used by protobuf plugins or special
      * cases like the proto compiler. Other uses are discouraged and
      * developers should rely on the protoreflect APIs for their client language.
@@ -480,7 +477,6 @@ class MessageOptions extends \Google\Protobuf\Internal\Message
 
     /**
      * Any features defined in the specific edition.
-     * See https://protobuf.dev/editions/features/
      * WARNING: This field should only be used by protobuf plugins or special
      * cases like the proto compiler. Other uses are discouraged and
      * developers should rely on the protoreflect APIs for their client language.

@@ -32,7 +32,6 @@ class ExtensionRangeOptions extends \Google\Protobuf\Internal\Message
     private $declaration;
     /**
      * Any features defined in the specific edition.
-     * See https://protobuf.dev/editions/features/
      *
      * Generated from protobuf field <code>optional .google.protobuf.FeatureSet features = 50;</code>
      */
@@ -60,7 +59,6 @@ class ExtensionRangeOptions extends \Google\Protobuf\Internal\Message
      *           used externally.
      *     @type \Google\Protobuf\Internal\FeatureSet $features
      *           Any features defined in the specific edition.
-     *           See https://protobuf.dev/editions/features/
      *     @type int $verification
      *           The verification state of the range.
      *           TODO: flip the default to DECLARATION once all empty ranges
@@ -131,7 +129,6 @@ class ExtensionRangeOptions extends \Google\Protobuf\Internal\Message
 
     /**
      * Any features defined in the specific edition.
-     * See https://protobuf.dev/editions/features/
      *
      * Generated from protobuf field <code>optional .google.protobuf.FeatureSet features = 50;</code>
      * @return \Google\Protobuf\Internal\FeatureSet|null
@@ -153,7 +150,6 @@ class ExtensionRangeOptions extends \Google\Protobuf\Internal\Message
 
     /**
      * Any features defined in the specific edition.
-     * See https://protobuf.dev/editions/features/
      *
      * Generated from protobuf field <code>optional .google.protobuf.FeatureSet features = 50;</code>
      * @param \Google\Protobuf\Internal\FeatureSet $var

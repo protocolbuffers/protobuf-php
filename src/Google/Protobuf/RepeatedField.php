@@ -27,7 +27,7 @@ use Traversable;
  *
  * @template T
  * @implements \ArrayAccess<int, T>
- * @implements \IteratorAggregate<int, T>
+ * @implements \IteratorAggregate<T>
  */
 class RepeatedField implements \ArrayAccess, \IteratorAggregate, \Countable
 {
@@ -217,7 +217,6 @@ class RepeatedField implements \ArrayAccess, \IteratorAggregate, \Countable
 
     /**
      * @ignore
-     * @return Traversable<int, T>
      */
     public function getIterator(): Traversable
     {
